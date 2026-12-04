@@ -1,0 +1,6 @@
+{
+  "name": "Digital Ocean Explorer",
+  "description": "An immersive 3D underwater exploration simulator and marine discovery platform spanning eight ocean zones from sunlit coral reefs to the hadal trench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
